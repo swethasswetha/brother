@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>  <head>
+  <meta charset="utf-8">
+        <title>greeting message</title>
+         <link rel="stylesheet" href="new.css">
+        <style>
+          body{
+            margin-top: 15px;
+          background-image: url("ben10.jpg");
+           background-size:cover;
+           
+          width: 90%;
+          height: 90%; 
+           background-repeat: no-repeat;
+           background-position: center;
+           height: 90vh;
+          margin: 0;
+          }
+            #para{
+
+             margin-left: 40%;
+               font-size: 2rem;
+            font-weight: bold;
+            color: #40ead9;
+            background:linear-gradient(90deg,#d73721,#3210b0);
+          -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+
+            text-shadow: 2px 2px 0px rgba(255,192,203,0.4);
+            font-family:'Courier New', Courier, monospace;
+            }
+            .front{
+              margin: 30PX;
+               background-image: url("watch.jpg");
+           background-size:cover;
+           background-color: rgb(189, 92, 92);
+                 
+
+          
+          margin: 0;
+             
+              text-align: center;
+             /* background: linear-gradient(135deg,#8650e3,#e8389c);*/
+              color: white;
+              font-size: 1.5rem;
+              font-weight: bold;
+              box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            }
+            .back{
+                margin: 30PX;
+                  background-image: url("xwatch.jpg");
+           background-size:cover;
+             /*background: linear-gradient(135deg,#76a3d8,#e8389c);*/
+              text-align: center;
+             
+              color: whitesmoke;
+              
+              box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            }
+           .front #btn{
+            background-color: white;
+                
+                border-radius: 5px;}            
+            
+            p{
+               border-top: 30%;
+                color: rgb(233, 205, 49);
+            }
+            button{
+              display: flex;
+              margin-left: 50%;
+              margin-top: 40%;
+              background-color: gray;
+              border: 3px solid rgb(229, 220, 220);
+              border-radius :5px ;
+              color: aliceblue;
+            }
+            #korean{
+              color: #d73721;
+              size: 5px;
+            }
+              
+          
+            </style>
+        </head>
+        <body>
+            <div  class="pa">
+                <h1 id="para">
+
+                </h1>
+
+            </div>
+            <div class="container">
+                <div  class="card">
+                
+               
+                <div class="front">
+                
+                    <h3><span id="bro">This is for you BROTHER ee</span> <br><span id="korean">&#128153;&#128525;</span><h3><br><br><br>
+                    
+<h5>                      <p>place cursor inside</p>
+                    
+                </div>
+                <div  class="back" >
+                    <h4>Bother is the first best friend, fighting parter, advisor and  the best atherapists. The one with whom you  can talk about anything anytime. Cherish this bond and space of complete non-judgement today and everyday!</h4>
+                    
+                    <h3>DEAR BROTHER, May the bond of love between us always remain strong, thank youfor being the most wonderful brother wishing you a very good health and wonder life ahead</h5></div>
+                </div> 
+               
+                 </div>
+                  <form action="final.html" method="GET" target="_blank">
+                    <button type="submit"  id="button">press here</button>  
+                  </form>   
+                <script>
+                    const params=new  URLSearchParams(window.location.search);
+                    const name=params.get('name');
+                    if (name){  
+                       document.getElementById("para").textContent=`HI, ${name} ANNEY !!!!  `;
+                    }else{
+                        document.getElementById("para").textContent=`Hi! Dear Anna`;
+                    }
+                   
+                  </script>
+            </body>
+            </html>
